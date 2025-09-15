@@ -1,0 +1,15 @@
+<ul>
+    <li>
+      {{ root }}
+      @if (getChildNode(root).length > 0) {
+        <ul>
+          @for (child of getChildNode(root); track child) {
+            <li>
+              - <app-tree-view [root]="child" [tree]="tree"></app-tree-view>
+            </li>
+          }
+        </ul>
+      }
+    </li>
+  </ul>
+  
